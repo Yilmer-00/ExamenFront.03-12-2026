@@ -9,7 +9,7 @@
   import ProductosAxios from './pages/ProductosAxios.jsx';
   import Carrito from './pages/Carrito.jsx';
   import Resumen from './pages/Resumen.jsx';
-  // import NoEncontrado from './pages/NoEncontrado.jsx';
+  import NoEncontrado from './pages/NoEncontrado.jsx';
 
   import './App.css'
 

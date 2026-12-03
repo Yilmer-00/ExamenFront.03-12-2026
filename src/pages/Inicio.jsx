@@ -15,11 +15,10 @@
         </p>
 
         <div className="inicio__tarjetas">
-            {/* Tarjeta de la Section 1  */}
+            {/* targetas 2 */}
             <article className="tarjeta-inicio">
             <img src={bannerCatalogo} alt="Vista previa del catálogo" />
             <h3>Vitrina</h3>
-            {/* <p>Productos con fetch (FakeStoreAPI) y con Axios (DummyJSON).</p> */}
             <button
                 type="button"
                 className="btn btn--primario"
@@ -29,7 +28,7 @@
             </button>
             </article>
 
-            {/* Tarjeta de la Section 2 */}
+            {/* targetas 2*/}
             <article className="tarjeta-inicio">
             <img src={bannerCompras} alt="Vista previa del carrito" />
             <h3>Mi Canasta</h3>

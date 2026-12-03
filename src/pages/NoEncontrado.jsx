@@ -1,0 +1,18 @@
+
+import { useNavigate } from 'react-router-dom';
+
+function NoEncontrado() {
+  const navigate = useNavigate();
+
+  return (
+    //en esta vistas se deplegara un error cuando no se compre con la canasta vacia
+    <div className="estado estado--vacio">
+      <h2>404 · Página no encontrada</h2>
+      <button type="button" className="btn btn--secundario" onClick={() => navigate(-1)}>
+        ← Volver
+      </button>
+    </div>
+  );
+}
+
+export default NoEncontrado;

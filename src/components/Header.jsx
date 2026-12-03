@@ -33,8 +33,8 @@
             className="header__carrito"
             onClick={() => navigate('/compras')}
             aria-label={`Ver carrito, ${totalUnidades} productos`}
-        >
-            🛒
+        > 🛒
+        {/* muestra cuantas unidades lleva*/}
             {totalUnidades > 0 && (
             <span className="header__burbuja">{totalUnidades}</span>
             )}
