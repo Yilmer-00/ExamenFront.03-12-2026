@@ -15,7 +15,7 @@
         </p>
 
         <div className="inicio__tarjetas">
-            {/* targetas 2 */}
+            {/* targetas 1 con boton que lleva a vitrina */}
             <article className="tarjeta-inicio">
             <img src={bannerCatalogo} alt="Vista previa del catálogo" />
             <h3>Vitrina</h3>
@@ -28,7 +28,7 @@
             </button>
             </article>
 
-            {/* targetas 2*/}
+            {/* targetas 2  con boton que lleva a canasta*/}
             <article className="tarjeta-inicio">
             <img src={bannerCompras} alt="Vista previa del carrito" />
             <h3>Mi Canasta</h3>

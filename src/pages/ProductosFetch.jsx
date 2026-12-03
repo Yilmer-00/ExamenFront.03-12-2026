@@ -4,15 +4,17 @@ import { useState, useEffect } from 'react';
 import { useCarritoStore } from '../store/useCarritoStore.js';
 import { formatearPrecio } from '../utils/formato.js';
 
+//llamamos a la api que trae productos
 const URL_FAKESTORE = 'https://fakestoreapi.com/products';
 
+//manejo de estados
 function ProductosFetch() {
   const [productos, setProductos] = useState([]); 
   const [cargando, setCargando] = useState(true); 
   const [error, setError] = useState(null); 
   const [busqueda, setBusqueda] = useState(''); 
 
-  
+  //pide los datos con un use useEffect con limpieza de controller
   const agregarProducto = useCarritoStore((state) => state.agregarProducto);
   useEffect(() => {
     const controlador = new AbortController();
