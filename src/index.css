@@ -1,20 +1,20 @@
 
 :root {
-  --verde-900: #a20ecf;
+  --verde-900: #0ecf38;
   --verde-700: #369c33; 
-  --verde-500: #e0dd00ea;
+  --verde-500: #83ff89ea;
   --verde-100: #CCFBF1;
-  --naranja-600: #2024f3;
-  --naranja-500: #103686;
-  --ambar-400: #e0ec74;
-  --rojo-600: #464242;
-  --rojo-100: #FEE2E2;
-  --gris-900: #0750b6; 
+  --naranja-600: #f0b800;
+  --naranja-500: #dfac07;
+  --ambar-400: #00ff2a;
+  --rojo-600: #f30000;
+  --rojo-100: #850e0e;
+  --gris-900: #000000; 
   --gris-600: #4B5563;
-  --gris-300: #D1D5DB;
+  --gris-300: #979797;
   --gris-100: #153161; 
   --blanco: #dcdedf;
-  --sombra: 0 4px 14px #0000001A;  
+  --sombra: 0 4px 14px #ffffff1a;  
   --radio: 12px;
 }
 
