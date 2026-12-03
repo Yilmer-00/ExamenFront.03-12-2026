@@ -1,8 +1,8 @@
     //importamos UseNcvigate
     import { useNavigate } from 'react-router-dom';
 
-    import bannerCatalogo from '../assets/banner-catalogo.svg';
-    import bannerCompras from '../assets/banner-compras.svg';
+    import bannerCatalogo from '../assets/portada.svg';
+    import bannerCompras from '../assets/portada.svg';
 
     function Inicio() {
     const navigate = useNavigate();
