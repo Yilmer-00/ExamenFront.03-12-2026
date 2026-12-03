@@ -90,7 +90,7 @@ function ProductosAxios() {
           <span className="spinner" aria-hidden="true"></span>
         </div>
       ) : error ? (
-        <div className="estado estado--error">⚠️ {error}</div>
+        <div className="estado estado--error">error {error}</div>
       ) : (
         <div className="grilla">
           {productos.map((producto) => (

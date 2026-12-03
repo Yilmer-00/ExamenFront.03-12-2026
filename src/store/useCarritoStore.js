@@ -4,6 +4,7 @@ export const useCarritoStore = create((set) => ({
   productos: [],
 
 
+  //seccion agregar 
   agregarProducto: (producto) =>
     set((state) => {
       const existe = state.productos.find((p) => p.id === producto.id);

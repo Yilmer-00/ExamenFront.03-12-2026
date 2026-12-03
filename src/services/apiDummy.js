@@ -1,4 +1,4 @@
-
+//importamos axios
 import axios from 'axios';
 
 export const apiDummy = axios.create({

@@ -1,9 +1,11 @@
     import { useState, useEffect } from "react";
 
+    //importamos Use carrito
     import { useCarritoStore } from "../store/useCarritoStore.js";
+    //importamos el formato 
     import { formatearPrecio } from "../utils/formato.js";
 
-    const COSTO_ENVIO = 5; // USD fijos de envío (valor de ejemplo)
+    const COSTO_ENVIO = 5; 
 
     function Resumen() {
     const productos = useCarritoStore((state) => state.productos);
@@ -11,19 +13,18 @@
 
     const [mensaje, setMensaje] = useState("");
 
-    // ---------- CÁLCULOS (derivados del estado) ----------
     const unidades = productos.reduce((acc, p) => acc + p.cantidad, 0);
     const subtotal = productos.reduce((acc, p) => acc + p.precio * p.cantidad, 0);
     const envio = productos.length > 0 ? COSTO_ENVIO : 0;
     const total = subtotal + envio;
 
-    // ---------- EFECTO: borrar el mensaje a los 4 s ----------
+   //borrar el mensaje a los 4 s
     useEffect(() => {
-        if (!mensaje) return; // si no hay mensaje, no hacemos nada
+        if (!mensaje) return;
 
         const temporizador = setTimeout(() => setMensaje(""), 4000);
 
-        // Limpieza: si el componente se desmonta antes, cancelamos
+        //si el componente se desmonta antes, cancelamos
         return () => clearTimeout(temporizador);
     }, [mensaje]);
 
@@ -54,7 +55,7 @@
         </dl>
 
         <div className="resumen__acciones">
-            {/* disabled: estado visual deshabilitado (ver CSS :disabled) */}
+            {/* disabled: estado visual deshabilitado */}
             <button
             type="button"
             className="btn btn--primario"
@@ -69,7 +70,7 @@
             onClick={vaciarCarrito}
             disabled={productos.length === 0}
             >
-            Vaciar carrito
+            Vaciar canastita
             </button>
         </div>
 

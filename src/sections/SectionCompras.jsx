@@ -1,6 +1,9 @@
+    //importamos NavLink y Outlet
     import { NavLink, Outlet } from 'react-router-dom';
 
+    //importamos la imagen
     import banner from '../assets/portada.svg';
+    //use carrito
     import { useCarritoStore } from '../store/useCarritoStore.js';
 
     function SectionCompras() {
@@ -19,7 +22,7 @@
             canasta ({distintos})
             </NavLink>
             <NavLink to="/compras/resumen" className="pestanas__item">
-            Resumen de compra
+            pedido
             </NavLink>
         </div>
 

@@ -66,18 +66,15 @@
     color 0.2s;
 }
 
-/* ESTADO hover */
 .navbar__btn:hover {
   background-color: var(--verde-700);
   color: var(--blanco);
 }
 
-/* ESTADO active (mientras se presiona) */
 .navbar__btn:active {
   transform: scale(0.96);
 }
 
-/* ESTADO activo (ruta actual) — clase puesta desde React */
 .navbar__btn--activo {
   background-color: var(--ambar-400);
   color: var(--gris-900);
@@ -88,3 +85,5 @@
   background-color: var(--ambar-400);
   color: var(--gris-900);
 }
+
+
